@@ -199,7 +199,7 @@ The compiled debug APK will be generated at:
 | `GET` | `/` | Serves the full E2EE Web Client | HTML / Web Application |
 | `GET` | `/status` | Relay health status dashboard | HTML Status Page |
 | `GET` | `/api/status` | JSON service health & uptime metrics | `{"status":"UP", "uptimeSeconds":...}` |
-| `POST` | `/api/rooms` | Generates a new 15-minute ephemeral room | `{"roomCode":"NEX-XXXX", "createdAt":...}` |
+| `POST` | `/api/rooms` | Generates a new 15-minute ephemeral room | `{"roomCode":"<6-character code, e.g. AB12CD>", "createdAt":...}` |
 | `GET` | `/api/rooms/{code}/info` | Verifies room existence and occupancy | `{"roomCode":"...", "participantCount":1}` |
 
 ### WebSocket Relay Protocol
